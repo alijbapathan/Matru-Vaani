@@ -23,3 +23,8 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/data/rules.json
+    - assets/data/aliases.json
+    - assets/data/guideline_chunks.json
+    - assets/data/clinics.json

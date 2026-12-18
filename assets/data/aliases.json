@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "status": "draft_pending_clinician_review",
+  "symptoms": [
+    {
+      "key": "bleeding",
+      "aliases": {
+        "en": ["heavy bleeding", "vaginal bleeding", "bleeding", "spotting blood", "blood loss", "hemorrhage"],
+        "hi": ["अधिक रक्तस्राव", "खून बहना", "रक्तस्राव", "खून आ रहा", "ब्लीडिंग"],
+        "mr": ["जास्त रक्तस्राव", "योनीतून रक्तस्राव", "रक्तस्राव", "रक्तस्त्राव", "रक्त जात आहे", "रक्त येणे"]
+      }
+    },
+    {
+      "key": "heavyMenstrualBleeding",
+      "aliases": {
+        "en": ["heavy period", "heavy menstrual bleeding", "soaking pads", "excessive period"],
+        "hi": ["माहवारी में अधिक खून", "भारी माहवारी", "ज्यादा पीरियड"],
+        "mr": ["जास्त मासिक पाळी", "पाळीत जास्त रक्तस्राव", "अती रक्तस्राव"]
+      }
+    },
+    {
+      "key": "severeHeadache",
+      "aliases": {
+        "en": ["severe headache", "bad headache", "headache", "head pain"],
+        "hi": ["तेज़ सिरदर्द", "तेज सिरदर्द", "सिरदर्द", "सिर में दर्द"],
+        "mr": ["तीव्र डोकेदुखी", "खूप डोकेदुखी", "डोकेदुखी", "डोकं दुखतं"]
+      }
+    },
+    {
+      "key": "blurredVision",
+      "aliases": {
+        "en": ["blurred vision", "blurry vision", "vision problem", "seeing spots"],
+        "hi": ["धुंधली दृष्टि", "धुंधला दिखना", "आंखों के आगे अंधेरा"],
+        "mr": ["अंधुक दिसणे", "अंधुक दिसते", "डोळ्यांपुढे अंधारी", "धूसर दिसणे"]
+      }
+    },
+    {
+      "key": "swelling",
+      "aliases": {
+        "en": ["face swelling", "hand swelling", "swollen face", "swollen hands", "swelling", "edema"],
+        "hi": ["चेहरे में सूजन", "हाथ में सूजन", "पैरों में सूजन", "सूजन"],
+        "mr": ["चेहरा सुजणे", "हात सुजणे", "पाय सुजणे", "चेहऱ्यावर सूज", "सूज"]
+      }
+    },
+    {
+      "key": "fever",
+      "aliases": {
+        "en": ["high fever", "fever", "temperature", "chills"],
+        "hi": ["तेज़ बुखार", "बुखार", "तापमान"],
+        "mr": ["तीव्र ताप", "ताप", "अंगात ताप"]
+      }
+    },
+    {
+      "key": "fainting",
+      "aliases": {
+        "en": ["fainting", "fainted", "convulsions", "seizure", "fits", "unconscious"],
+        "hi": ["बेहोशी", "बेहोश", "दौरे", "झटके", "चक्कर आकर गिरना"],
+        "mr": ["बेशुद्धी", "बेशुद्ध", "झटके", "फिट्स", "मूर्च्छा"]
+      }
+    },
+    {
+      "key": "pain",
+      "aliases": {
+        "en": ["severe abdominal pain", "severe stomach pain", "abdominal pain", "stomach pain", "belly pain", "cramping"],
+        "hi": ["पेट में तेज़ दर्द", "तेज पेट दर्द", "पेट दर्द", "असहनीय पेट दर्द"],
+        "mr": ["तीव्र पोटदुखी", "खूप पोट दुखणे", "पोटदुखी", "पोटात तीव्र कळ"]
+      }
+    },
+    {
+      "key": "vomiting",
+      "aliases": {
+        "en": ["persistent vomiting", "severe vomiting", "vomiting", "throwing up", "nausea"],
+        "hi": ["लगातार उल्टी", "बार-बार उल्टी", "उल्टी", "जी मिचलाना"],
+        "mr": ["सतत उलट्या", "वारंवार उलट्या", "उलट्या", "मळमळ"]
+      }
+    },
+    {
+      "key": "breathless",
+      "aliases": {
+        "en": ["difficulty breathing", "shortness of breath", "breathless", "hard to breathe"],
+        "hi": ["सांस लेने में कठिनाई", "सांस फूलना", "दम घुटना"],
+        "mr": ["श्वास घेण्यास त्रास", "धाप लागणे", "दम लागणे"]
+      }
+    },
+    {
+      "key": "reducedFetalMovement",
+      "aliases": {
+        "en": ["reduced fetal movement", "baby not moving", "less baby movement", "no fetal movement"],
+        "hi": ["बच्चे की हलचल कम", "शिशु की हलचल कम", "बच्चा नहीं हिल रहा"],
+        "mr": ["बाळाची हालचाल कमी", "बाळ हलत नाही", "गर्भाची हालचाल कमी"]
+      }
+    },
+    {
+      "key": "fluidLeakage",
+      "aliases": {
+        "en": ["fluid leakage", "water leaking", "water broke", "leaking fluid"],
+        "hi": ["पानी छूटना", "तरल रिसाव", "पानी बहना"],
+        "mr": ["पाणी जाणे", "पाण्याचा स्राव", "पाणी गळणे"]
+      }
+    },
+    {
+      "key": "dizziness",
+      "aliases": {
+        "en": ["dizziness", "dizzy", "lightheaded", "vertigo", "spinning head"],
+        "hi": ["चक्कर आना", "चक्कर", "सिर घूमना"],
+        "mr": ["चक्कर येणे", "चक्कर", "डोके गरगरणे"]
+      }
+    },
+    {
+      "key": "weakness",
+      "aliases": {
+        "en": ["severe weakness", "weakness", "fatigue", "tiredness", "exhausted"],
+        "hi": ["कमजोरी", "थकान", "बहुत थकान"],
+        "mr": ["अशक्तपणा", "थकवा", "खूप थकवा"]
+      }
+    },
+    {
+      "key": "burningUrine",
+      "aliases": {
+        "en": ["burning urine", "painful urination", "burning when peeing"],
+        "hi": ["पेशाब में जलन", "पेशाब करते समय दर्द"],
+        "mr": ["लघवीत जळजळ", "लघवी करताना त्रास"]
+      }
+    },
+    {
+      "key": "paleSkin",
+      "aliases": {
+        "en": ["pale skin", "paleness", "anemia signs", "pale eyes"],
+        "hi": ["पीलापन", "खून की कमी", "चेहरा पीला"],
+        "mr": ["फिकटपणा", "रक्ताची कमतरता", "चेहरा फिकट"]
+      }
+    },
+    {
+      "key": "foulDischarge",
+      "aliases": {
+        "en": ["foul discharge", "bad smell discharge", "unusual discharge"],
+        "hi": ["बदबूदार स्राव", "सफेद पानी बदबू"],
+        "mr": ["दुर्गंधीयुक्त स्राव", "पांढरा स्राव वास"]
+      }
+    },
+    {
+      "key": "chestPain",
+      "aliases": {
+        "en": ["chest pain", "tight chest", "heart pain"],
+        "hi": ["सीने में दर्द", "छाती में दर्द"],
+        "mr": ["छातीत दुखणे", "छातीत वेदना"]
+      }
+    },
+    {
+      "key": "painfulPeriod",
+      "aliases": {
+        "en": ["painful period", "period cramps", "dysmenorrhea"],
+        "hi": ["माहवारी में दर्द", "पीरियड क्रैम्प"],
+        "mr": ["पाळीतील वेदना", "मासिक पाळीत पोट दुखणे"]
+      }
+    },
+    {
+      "key": "irregularPeriod",
+      "aliases": {
+        "en": ["irregular period", "missed period", "delayed period"],
+        "hi": ["अनियमित माहवारी", "पीरियड रुकना"],
+        "mr": ["अनियमित मासिक पाळी", "पाळी चुकणे"]
+      }
+    }
+  ]
+}

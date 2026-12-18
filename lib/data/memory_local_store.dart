@@ -3,6 +3,7 @@ import 'visit_record.dart';
 
 class MemoryLocalStore implements LocalStore {
   final List<VisitRecord> _visits = [];
+  final List<LocalFacility> _facilities = [];
 
   @override
   String get storageLabel => 'temporary memory';
@@ -28,4 +29,17 @@ class MemoryLocalStore implements LocalStore {
 
   @override
   Future<void> deleteAllVisits() async => _visits.clear();
+
+  @override
+  Future<List<LocalFacility>> listFacilities() async => List.of(_facilities);
+
+  @override
+  Future<void> saveFacility(LocalFacility facility) async {
+    _facilities.removeWhere((existing) => existing.id == facility.id);
+    _facilities.add(facility);
+  }
+
+  @override
+  Future<void> deleteFacility(String id) async =>
+      _facilities.removeWhere((facility) => facility.id == id);
 }

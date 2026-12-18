@@ -1,0 +1,5 @@
+{
+  "schema_version": "1.0.0",
+  "note": "Intentionally empty by default. Do not fabricate hospitals or phone numbers. ASHA workers can add verified local PHC/CHC entries inside the app, which persist offline on the device.",
+  "facilities": []
+}

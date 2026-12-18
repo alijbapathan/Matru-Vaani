@@ -90,4 +90,21 @@ class LocalDatabase {
     final db = await database;
     await db.delete('visits');
   }
+
+  Future<List<LocalFacility>> listFacilities() async {
+    final db = await database;
+    final rows = await db.query('facilities', orderBy: 'name COLLATE NOCASE');
+    return rows.map(LocalFacility.fromDatabaseRow).toList();
+  }
+
+  Future<void> saveFacility(LocalFacility facility) async {
+    final db = await database;
+    await db.insert('facilities', facility.toDatabaseRow(),
+        conflictAlgorithm: ConflictAlgorithm.replace);
+  }
+
+  Future<void> deleteFacility(String id) async {
+    final db = await database;
+    await db.delete('facilities', where: 'id = ?', whereArgs: [id]);
+  }
 }

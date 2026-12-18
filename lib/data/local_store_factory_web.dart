@@ -6,6 +6,7 @@ import 'local_store.dart';
 import 'visit_record.dart';
 
 const _visitStorageKey = 'matru_vaani.astha_visits.v1';
+const _facilityStorageKey = 'matru_vaani.facilities.v1';
 
 Future<LocalStore> createLocalStore() async {
   final store = _BrowserLocalStore();
@@ -24,6 +25,9 @@ class _BrowserLocalStore implements LocalStore {
   Future<void> initialize() async {
     if (web.window.localStorage.getItem(_visitStorageKey) == null) {
       web.window.localStorage.setItem(_visitStorageKey, '[]');
+    }
+    if (web.window.localStorage.getItem(_facilityStorageKey) == null) {
+      web.window.localStorage.setItem(_facilityStorageKey, '[]');
     }
   }
 
@@ -50,8 +54,7 @@ class _BrowserLocalStore implements LocalStore {
 
   @override
   Future<void> deleteVisit(String id) async {
-    final visits = await listVisits()
-      ..removeWhere((visit) => visit.id == id);
+    final visits = await listVisits()..removeWhere((visit) => visit.id == id);
     web.window.localStorage.setItem(_visitStorageKey,
         jsonEncode(visits.map((record) => record.toJson()).toList()));
   }
@@ -59,5 +62,31 @@ class _BrowserLocalStore implements LocalStore {
   @override
   Future<void> deleteAllVisits() async {
     web.window.localStorage.setItem(_visitStorageKey, '[]');
+  }
+
+  @override
+  Future<List<LocalFacility>> listFacilities() async {
+    final raw = web.window.localStorage.getItem(_facilityStorageKey) ?? '[]';
+    final rows = jsonDecode(raw) as List<dynamic>;
+    return rows
+        .map((row) => LocalFacility.fromJson(
+            Map<String, dynamic>.from(row as Map<dynamic, dynamic>)))
+        .toList();
+  }
+
+  @override
+  Future<void> saveFacility(LocalFacility facility) async {
+    final list = await listFacilities();
+    list.removeWhere((item) => item.id == facility.id);
+    list.add(facility);
+    web.window.localStorage.setItem(_facilityStorageKey,
+        jsonEncode(list.map((item) => item.toJson()).toList()));
+  }
+
+  @override
+  Future<void> deleteFacility(String id) async {
+    final list = await listFacilities()..removeWhere((item) => item.id == id);
+    web.window.localStorage.setItem(_facilityStorageKey,
+        jsonEncode(list.map((item) => item.toJson()).toList()));
   }
 }

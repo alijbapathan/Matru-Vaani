@@ -46,4 +46,16 @@ class _SqliteLocalStore implements LocalStore {
 
   @override
   Future<void> deleteAllVisits() => LocalDatabase.instance.deleteAllVisits();
+
+  @override
+  Future<List<LocalFacility>> listFacilities() =>
+      LocalDatabase.instance.listFacilities();
+
+  @override
+  Future<void> saveFacility(LocalFacility facility) =>
+      LocalDatabase.instance.saveFacility(facility);
+
+  @override
+  Future<void> deleteFacility(String id) =>
+      LocalDatabase.instance.deleteFacility(id);
 }

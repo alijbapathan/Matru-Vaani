@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "status": "draft_reference_summaries_pending_review",
+  "note": "Concise offline educational summaries mapped to public guideline categories. Not verbatim official pages; review with a qualified clinician before clinical deployment.",
+  "chunks": [
+    {
+      "id": "GL-ANC-01",
+      "language": "en",
+      "topic": "Headache, swelling and blood pressure monitoring",
+      "tags": ["severeHeadache", "swelling", "blurredVision", "bp", "pregnancy"],
+      "body": "During pregnancy, blood pressure should be checked at routine ANC visits. Headache, face/hand swelling, or blurred vision should always be assessed promptly by an ANM or doctor.",
+      "source": "NHM/MoHFW MCP Card & WHO ANC Guidance (draft summary)"
+    },
+    {
+      "id": "GL-ANC-01-HI",
+      "language": "hi",
+      "topic": "सिरदर्द, सूजन और रक्तचाप जाँच",
+      "tags": ["severeHeadache", "swelling", "blurredVision", "bp", "pregnancy", "सिरदर्द", "सूजन"],
+      "body": "गर्भावस्था के दौरान प्रत्येक नियमित एएनसी विज़िट पर रक्तचाप की जाँच कराएँ। सिरदर्द, चेहरे/हाथ में सूजन या धुंधली दृष्टि होने पर तुरंत एएनएम या डॉक्टर को दिखाएँ।",
+      "source": "NHM/MoHFW MCP Card & WHO ANC Guidance (draft summary)"
+    },
+    {
+      "id": "GL-ANC-01-MR",
+      "language": "mr",
+      "topic": "डोकेदुखी, सूज आणि रक्तदाब तपासणी",
+      "tags": ["severeHeadache", "swelling", "blurredVision", "bp", "pregnancy", "डोकेदुखी", "सूज"],
+      "body": "गर्भधारणेदरम्यान नियमित एएनसी भेटींमध्ये रक्तदाब तपासणे गरजेचे आहे. डोकेदुखी, चेहरा/हातावर सूज किंवा अंधुक दिसल्यास तात्काळ एएनएम किंवा डॉक्टरांना दाखवा.",
+      "source": "NHM/MoHFW MCP Card & WHO ANC Guidance (draft summary)"
+    },
+    {
+      "id": "GL-FEV-02",
+      "language": "en",
+      "topic": "Fever and infection precautions",
+      "tags": ["fever", "burningUrine", "foulDischarge", "vomiting"],
+      "body": "Drink clean boiled/safe water, rest, and consult the nearest ANM/PHC if fever, persistent vomiting, burning urination, or unusual discharge occurs. Avoid self-medication.",
+      "source": "NHM/MoHFW National ANC Guidance (draft summary)"
+    },
+    {
+      "id": "GL-FEV-02-HI",
+      "language": "hi",
+      "topic": "बुखार और संक्रमण में सावधानी",
+      "tags": ["fever", "burningUrine", "foulDischarge", "vomiting", "बुखार", "उल्टी"],
+      "body": "स्वच्छ पानी पिएँ, आराम करें और बुखार, लगातार उल्टी, पेशाब में जलन या असामान्य स्राव होने पर नजदीकी एएनएम/पीएचसी से मिलें। बिना सलाह दवा न लें।",
+      "source": "NHM/MoHFW National ANC Guidance (draft summary)"
+    },
+    {
+      "id": "GL-FEV-02-MR",
+      "language": "mr",
+      "topic": "ताप आणि संसर्गाची काळजी",
+      "tags": ["fever", "burningUrine", "foulDischarge", "vomiting", "ताप", "उलट्या"],
+      "body": "स्वच्छ पाणी प्या, विश्रांती घ्या आणि ताप, सतत उलट्या, लघवीत जळजळ किंवा असामान्य स्राव असल्यास जवळच्या एएनएम/पीएचसीला भेटा. डॉक्टरांशिवाय औषध घेऊ नका.",
+      "source": "NHM/MoHFW National ANC Guidance (draft summary)"
+    },
+    {
+      "id": "GL-RKSK-03",
+      "language": "en",
+      "topic": "Weakness, dizziness and adolescent nutrition",
+      "tags": ["weakness", "dizziness", "paleSkin", "painfulPeriod", "irregularPeriod", "adolescent"],
+      "body": "Persistent weakness, dizziness, or pale appearance may need screening for anemia at a PHC/sub-center. Balanced iron-rich meals (green leafy vegetables, dal, jaggery, lemon) support general health. Painful or irregular periods should be discussed with a health worker.",
+      "source": "RKSK Adolescent Health Materials (draft summary)"
+    },
+    {
+      "id": "GL-RKSK-03-HI",
+      "language": "hi",
+      "topic": "कमजोरी, चक्कर और किशोर स्वास्थ्य",
+      "tags": ["weakness", "dizziness", "paleSkin", "painfulPeriod", "irregularPeriod", "कमजोरी", "चक्कर"],
+      "body": "लगातार कमजोरी, चक्कर या पीलापन होने पर पीएचसी/उप-केंद्र में एनीमिया की जाँच कराएँ। हरी पत्तेदार सब्जियाँ, दाल, गुड़ और नींबू जैसे पोषक आहार लें। अनियमित या दर्दनाक माहवारी के लिए स्वास्थ्य कार्यकर्ता से बात करें।",
+      "source": "RKSK Adolescent Health Materials (draft summary)"
+    },
+    {
+      "id": "GL-RKSK-03-MR",
+      "language": "mr",
+      "topic": "अशक्तपणा, चक्कर आणि किशोरवयीन आरोग्य",
+      "tags": ["weakness", "dizziness", "paleSkin", "painfulPeriod", "irregularPeriod", "अशक्तपणा", "चक्कर"],
+      "body": "सतत अशक्तपणा, चक्कर किंवा फिकटपणा असल्यास पीएचसी/उपकेंद्रात रक्ताल्पता तपासणी करा. हिरव्या पालेभाज्या, डाळ, गूळ आणि लिंबू यांचा आहारात समावेश करा. अनियमित किंवा वेदनादायक पाळीसाठी आरोग्य सेविकेशी बोला.",
+      "source": "RKSK Adolescent Health Materials (draft summary)"
+    },
+    {
+      "id": "GL-GEN-04",
+      "language": "en",
+      "topic": "General maternal & adolescent wellness follow-up",
+      "tags": ["green", "routine", "followup", "general"],
+      "body": "Maintain routine ANC/health check-ups, stay hydrated, eat balanced meals, and keep emergency contact 108 accessible. Seek urgent care immediately if bleeding, convulsions, severe pain, difficulty breathing, or reduced fetal movement appear.",
+      "source": "WHO ANC & NHM/MoHFW Safe Motherhood (draft summary)"
+    },
+    {
+      "id": "GL-GEN-04-HI",
+      "language": "hi",
+      "topic": "सामान्य मातृ एवं किशोर स्वास्थ्य फॉलो-अप",
+      "tags": ["green", "routine", "followup", "general"],
+      "body": "नियमित स्वास्थ्य जाँच कराते रहें, पर्याप्त पानी पिएँ और संतुलित भोजन लें। आपातकालीन नंबर 108 तैयार रखें। रक्तस्राव, दौरे, तेज़ दर्द, सांस फूलना या शिशु की कम हलचल दिखने पर तुरंत अस्पताल जाएँ।",
+      "source": "WHO ANC & NHM/MoHFW Safe Motherhood (draft summary)"
+    },
+    {
+      "id": "GL-GEN-04-MR",
+      "language": "mr",
+      "topic": "सामान्य मातृ व किशोर आरोग्य पाठपुरावा",
+      "tags": ["green", "routine", "followup", "general"],
+      "body": "नियमित आरोग्य तपासणी सुरू ठेवा, भरपूर पाणी प्या आणि संतुलित आहार घ्या. आपत्कालीन नंबर 108 जवळ ठेवा. रक्तस्राव, झटके, तीव्र पोटदुखी, धाप लागणे किंवा बाळाची कमी हालचाल दिसल्यास तात्काळ रुग्णालयात जा.",
+      "source": "WHO ANC & NHM/MoHFW Safe Motherhood (draft summary)"
+    }
+  ]
+}

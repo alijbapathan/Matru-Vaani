@@ -8,4 +8,7 @@ abstract interface class LocalStore {
   Future<void> saveVisit(VisitRecord visit);
   Future<void> deleteVisit(String id);
   Future<void> deleteAllVisits();
+  Future<List<LocalFacility>> listFacilities();
+  Future<void> saveFacility(LocalFacility facility);
+  Future<void> deleteFacility(String id);
 }
